@@ -1,9 +1,18 @@
 ## INTERIM DATABASE VERIFICATION
 
 * The purpose of this database is to transition from the MS Access Database to a SSMS / Application based data system being used for Interim Invoice Verification. 
+***
+# PROGRESS LOG
+|Date|Progress Detail|
+|------|-------------------------------------------------------------------------------------------------------------| 
+|13-Dec|	Daily Verification and Weekly Verification screen designs done|
+|16-Dec|	Daily Verification screen fully functional|
+|17-Dec|	Saturday Verification screen fully functional; source detail, assignments design finished|
+|23-Dec|	Help needed screen done; source detail screen fully functional|
+|26-Dec|	Assignments screen is now fully functional. The entire backend is functional and ready for testing|
 
 ***
-## MEETING / DISCUSSION / COLLABORATION LOG
+# MEETING / DISCUSSION / COLLABORATION LOG
 **On 12/17 - 1 hour - discussed idea for assignments - Contributors : Paul, Mike, Jan-Marie**
 Assignments:
 * Right now we have 57 sources and 929 unique scenarios
