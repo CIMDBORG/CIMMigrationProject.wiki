@@ -40,7 +40,6 @@
 |Brandon|Organization and Expansion training|1 hour|60%|12/20| |
 |Dom|Cleaning up Tables & Queries pages in OneNote|1 hour|100%|12/22|12/22|
 |Morty|Ssis 101|1:10|100%|12/26|12/26|
+|Dom|Learn Markdown Formatting Language for Github Wiki|30 mins|12/27|12/27|
 |Dom|Transfer Interim Database Info From OneNote to Github (formatting & organizing)|2 Hours|70%|12/27|12/27|
 |Dom|Transfer Billing Additional Tasks Table to GitHub Wiki|2 Hours|99%|12/27| |
-
-# Last Updated 12/27 From OneNote
