@@ -1,1 +1,1 @@
-Last Updated from Billing OneNote - **_1/6/2020_**
+**_1/6/2020_**  - Date Last Updated From Billing OneNote.
