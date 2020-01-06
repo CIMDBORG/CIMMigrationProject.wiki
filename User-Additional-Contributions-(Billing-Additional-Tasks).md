@@ -15,8 +15,8 @@
 |Jeff|Generate Comm Spec Query|10min|100%|11/22|11/22|
 |Jeff|Generate Data Security File Query|10min|100%|11/22|11/22|
 |Nick|Generate Duplicate Employee ID List Query|30min|100%|11/4|11/4|
-|Tau & Dom & Nick|Change Last Sign on to Date Query|10 min|100%|11/1|11/1|
-|Dom & Tau & Nick|Change Last Updated By to Date Query|10min|100%|11/1|11/1|
+|Tau - Dom - Nick|Change Last Sign on to Date Query|10 min|100%|11/1|11/1|
+|Dom - Tau - Nick|Change Last Updated By to Date Query|10min|100%|11/1|11/1|
 |Nick|ISPS Monthly DB Query Migration assistance|30min|100%|11/4|11/4|
 |Morty|Assist in finding AE in DWH to shorten co-UPSers Paper project manual search time|45min|100%|11/7|11/7|
 |Morty|Demonstrate SQL 101|1 hour|100%|11/06|11/06|
@@ -30,10 +30,10 @@
 |Mike Fig, Pawel, Dom|Interim Database - Back End|10 hours|80%|12/4|
 |Mike Fig, Pawel, Dom|Interim Database - Front End|4 hours|75%|11/21|
 |Mike|Add Purge Flag Query| | | |
-|Brandon/Tau/Morty/Jeff/Ellen|UAD Audit Database - Front End|1 hour| |11/11| |
-|Brandon/Tau/Morty/Jeff/Ellen|UAD Audit Database - Back End|3 hours| |12/12| |
+|Brandon - Tau - Morty - Jeff - Ellen|UAD Audit Database - Front End|1 hour| |11/11| |
+|Brandon - Tau - Morty - Jeff - Ellen|UAD Audit Database - Back End|3 hours| |12/12| |
 |Brandon|ISPS Monthly Task Database|2 hours|  |11/11| |
-|Tau/Pawel/Brandon|Error File Database Migration|1 hour| |12/6| |
+|Tau - Pawel - Brandon|Error File Database Migration|1 hour| |12/6| |
 |Mike Fig|Interim Database - Coding|12 Hours| |12/11|  |
 |Morty|DWH query for paper project|2 hours|100%|12/01|12/07|
 |Brandon|Exception Error Database|7 hours|85%|12/13|  |
@@ -43,3 +43,5 @@
 |Dom|Learn Markdown Formatting Language for Github Wiki|30 mins|100%|12/27|12/27|
 |Dom|Transfer Interim Database Info From OneNote to Github (formatting & organizing)|2 Hours|70%|12/27|12/27|
 |Dom|Transfer Billing Additional Tasks Table to GitHub Wiki|2 Hours|99%|12/27| |
+
+# Last Updated 01
