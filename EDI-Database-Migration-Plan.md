@@ -23,3 +23,31 @@
 |Database Design on SQL Server|12 Days|10/17/19|11/01/19|
 |Creation of New Tables in SQL Server|5 Days|11/04/19|11/08/19|
 |Convert Access Queries to SQL Stored Procedures/Create New Queries|12 Days|10/17/19|11/01/19|
+|**Screen Architecture**|--|--|--|
+|Login Mock-Ups|1 Day|11/01/19|11/01/19|
+|Dashboard Mock-Ups|6 Days|11/08/19|11/15/19|
+|Manager Mock-Ups|TBD|TBD|TBD|
+|Report Mock-Ups|11 Day|11/08/19|11/22/19|
+|**Screen Validation**|--|--|--|
+|**Login Menu - ID Based**|--|--|--|
+|Main Menu Display - Driven by Role|TBD|TBD|TBD|
+|**New Issues, BC, Defect, Inquiries, Key Entry Form - New Entries**|--|--|--|
+|**Pre-Populated Static Data**|--|--|--|
+|**System Pre-Populated Based on User Login**|--|--|--|
+|Selection For Users With More Than System|TBD|TBD|TBD|
+|Number of Days - # days an item has been opened to date|TBD|TBD|TBD|
+|Owner - Pre-Populated based on User Login|TBD|TBD|TBD|
+|**Manager - Pre-Populated Based on User Login**|--|--|--|
+|Need to account for Supes with Systems that fall under more than one manager|--|--|--|
+|**Pre-Populated Data - Editable**|--|--|--|
+|Status drop-down menu - default to Pending for new items|TBD|TBD|TBD|
+|Opened Date - Defaults to Current Date|TBD|TBD|TBD|
+|Title, Supporting Details, Business Impacts - 255 Characters|TBD|TBD|TBD|
+|**Manager Only**|--|--|--|
+|Hot Topic Checkbox - enabled for Manager only|TBD|TBD|TBD|
+|Manager Update Notes - enabled for Manager only|TBD|TBD|TBD|
+|Manager Review Checkbox - enabled for Manager only|TBD|TBD|TBD|
+|**Updates Required Checkbox - Enabled for Managers Only**|--|--|--|
+|Enable only when commencts are entered in Manager Update Notes|--|--|--|
+|**User Only**|--|--|--|
+|**Updates Completed Checkbox - enabled for User Only**|--|--|--|
