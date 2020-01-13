@@ -1,5 +1,5 @@
 Migration of the Issues Database to SQL Server
-	• Jan-Marie Perales
+	• Jan-Marie Perales|
 	• Pawel Kusiak
 	• Johnny Rivas
 	• Michael Figueroa
