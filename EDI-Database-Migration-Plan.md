@@ -51,3 +51,46 @@
 |Enable only when commencts are entered in Manager Update Notes|--|--|--|
 |**User Only**|--|--|--|
 |**Updates Completed Checkbox - enabled for User Only**|--|--|--|
+|**Build**|--|--|--|
+|**Screens**|--|--|--|
+|**New Login Screen**|--|--|--|
+|Based on ADID - flagged as either Manager or User|TBD|TBD|TBD|
+|**New Main Menu**|--|--|--|
+|New Issues, BC, Defect, Inquiries Key Entry Form|TBD|TBD|TBD|
+|New Prioritization by System Grid View|TBD|TBD|TBD|
+|Search|TBD|TBD|TBD|
+|Managers|TBD|TBD|TBD|
+|**New Weekly Tasks Menu**|--|--|--|
+|**Weekly System Priority Review**|--|--|--|
+|New Issues, BC, Defect, Inquiries Key Entry Form - display all items for User's system|TBD|TBD|TBD|
+|Selection for users with more than one System (select system to review?)|TBD|TBD|TBD|
+|**Weekly Priority Supervisor Review**|--|--|--|
+|New items entered in that have not been reviewed|TBD|TBD|TBD|
+|**Weekly Review of Closed Items**|--|--|--|
+|Items that have been closed which have not been reviewed|TBD|TBD|TBD|
+|**New Managers Menu**|--|--|--|
+|Manager Review of New Items|TBD|TBD|TBD|
+|**Manager - Hot Topic Review**|--|--|--|
+|New Issues, BC, Defect, Inquiries Key Entry Form - Hot Topic checkbox enabled|TBD|TBD|TBD|
+|**Manager - Director's Review**|--|--|--|
+|New Issues, BC, Defect, Inquiries Key Entry Form - for selected Director|TBD|TBD|TBD|
+|**Business Cases**|--|--|--|
+|BC - Submitted Review|TBD|TBD|TBD|
+|BC - Pending Review|TBD|TBD|TBD|
+|Executive Weekly Aging Report|TBD|TBD|TBD|
+|Executive My Talent End of Year Results|TBD|TBD|TBD|
+|**New Reports Menu**|--|--|--|
+|Aging Items|TBD|TBD|TBD|
+|Application Priority Report - PDF|TBD|TBD|TBD|
+|**Region Priority Reports**|--|--|--|
+|Region Priority Report of Open Items PDF|TBD|TBD|TBD|
+|Region Priority Report of Open Items Excel|TBD|TBD|TBD|
+|Region Priority Report of Closed Items Excel|TBD|TBD|TBD|
+|**Hot Topic Report**|--|--|--|
+|Manager Hot Topic Report PDF|TBD|TBD|TBD|
+|**Business Cases Report**|--|--|--|
+|Business Cases - Submitted for Approval PDF|TBD|TBD|TBD|
+|Business Cases - Pending Final Approval PDF|TBD|TBD|TBD|
+|Process Improvement/Value Added|TBD|TBD|TBD|
+|**New Search Screen**|--|--|--|
+|Search by User, System, BC/Issue/Defect/HDFS #|TBD|TBD|TBD|
