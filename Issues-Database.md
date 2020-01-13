@@ -4,6 +4,8 @@ Migration of the Issues Database to SQL Server
 	• Johnny Rivas
 	• Michael Figueroa
 	• Anthony Depinho (Intern)
+***
+
 
 Deliverables:
 1.   Migrate all Issues Database back-end tables to SQL Server.
