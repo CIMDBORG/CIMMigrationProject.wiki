@@ -1,9 +1,9 @@
 Migration of the Issues Database to SQL Server
-* 	• Jan-Marie Perales
-* 	• Pawel Kusiak
-* 	• Johnny Rivas
-* 	• Michael Figueroa
-* 	• Anthony Depinho (Intern)
+* 	 Jan-Marie Perales
+* 	 Pawel Kusiak
+* 	 Johnny Rivas
+* 	 Michael Figueroa
+* 	 Anthony Depinho (Intern)
 
 
 Deliverables:
