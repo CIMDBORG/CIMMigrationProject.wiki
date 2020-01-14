@@ -1,4 +1,4 @@
-Migration of the Issues Database to SQL Server
+**Migration of the Issues Database to SQL Server**
 * 	 Jan-Marie Perales
 * 	 Pawel Kusiak
 * 	 Johnny Rivas
@@ -6,7 +6,7 @@ Migration of the Issues Database to SQL Server
 * 	 Anthony Depinho (Intern)
 
 
-Deliverables:
+**Deliverables:**
 1.   Migrate all Issues Database back-end tables to SQL Server.
 2.   Connect the Issues Database front-end to the tables on SQL Server and test connectivity.
 3.   Verify existing queries are still functional and update accordingly in SQL Server if needed.
