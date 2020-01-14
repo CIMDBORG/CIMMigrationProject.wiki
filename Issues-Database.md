@@ -19,6 +19,14 @@ Deliverables:
 10. Fully migrate everyone over to the new front-end.
 11. Create and enhance existing reports that are still relevant.
 
+**Change History**
+
+| Change Name | Changes Made | Where Change Occurred | Old -> New Version # | Date Changed | Changed By | Approved By |
+|-------------|--------------|-----------------------|----------------------|--------------|------------|-------------|
+|             |              |                       |                      |              |            |             |
+|             |              |                       |                      |              |            |             |
+|             |              |                       |                      |              |            |             |
+
 **Timeline of Development**
 
 | Task Name                                                                                                                       | Duration | Start        | Finish       |
