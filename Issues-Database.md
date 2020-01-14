@@ -25,6 +25,23 @@ Deliverables:
 |-------------|--------------|-----------------------|----------------------|--------------|------------|-------------|
 |             |              |                       |                      |              |            |             |
 
+**SQL Server Tables**
+
+**[History]**
+
+| Column Name      | Type           | Allow Null?            |
+|------------------|----------------|------------------------|
+| [ID]             | [int]          | IDENTITY(1,1) NOT NULL |
+| [TaskNum]        | [int]          | NULL,                  |
+| [EntryDate]      | [date]         | NULL,                  |
+| [Status]         | [varchar](160) | NULL,                  |
+| [New_StatusNote] | [varchar](100) | NULL,                  |
+| [Timestamp]      | [date]         | NULL                   |
+
+**[New_Contacts]**
+
+**[New_Issues]**
+
 **Timeline of Development**
 
 | Task Name                                                                                                                       | Duration | Start        | Finish       |
