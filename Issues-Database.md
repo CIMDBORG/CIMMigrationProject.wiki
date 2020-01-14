@@ -24,8 +24,6 @@ Deliverables:
 | Change Name | Changes Made | Where Change Occurred | Old -> New Version # | Date Changed | Changed By | Approved By |
 |-------------|--------------|-----------------------|----------------------|--------------|------------|-------------|
 |             |              |                       |                      |              |            |             |
-|             |              |                       |                      |              |            |             |
-|             |              |                       |                      |              |            |             |
 
 **Timeline of Development**
 
