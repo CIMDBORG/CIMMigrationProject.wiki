@@ -18,7 +18,9 @@ Deliverables:
 9.   Permanently connect the Issues Database existing front-end to SQL Server
 10. Fully migrate everyone over to the new front-end.
 11. Create and enhance existing reports that are still relevant.
+
 **Timeline of Development**
+
 | Task Name                                                                                                                       | Duration | Start        | Finish       |
 |---------------------------------------------------------------------------------------------------------------------------------|----------|--------------|--------------|
 | New Production Support Database                                                                                                 | 479 days | Thu 3/1/18   | Tue 12/31/19 |
