@@ -106,7 +106,7 @@
 | [Presented]           | [bit]          | NULL,                   |
 | [Imp]                 | [bit]          | NULL,                   |
 | [ManagerMeeting]      | [bit]          | NULL,                   |
-
+| [Team_Members]      | [varchar(255)]          | NULL,                  |
 **Timeline of Development**
 
 | Task Name                                                                                                                       | Duration | Start        | Finish       |
