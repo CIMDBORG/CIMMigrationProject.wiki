@@ -2,22 +2,14 @@
 
 * The purpose of this database is to transition from the MS Access Database to a SSMS / Application based data system being used for Interim Invoice Verification. 
 ***
->[Back to Projects](https://github.com/CIMDBORG/CIMMigrationProject/wiki/__Interim-Verification-Database)
+
 >>[Progress](https://github.com/CIMDBORG/CIMMigrationProject/wiki/__Interim-Verification-Database-Progress)
 >>
->>[Meeting Log](https://github.com/CIMDBORG/CIMMigrationProject/wiki/__Interim-Verification-Database-Meeting Log)
+>>[Meeting Log](https://github.com/CIMDBORG/CIMMigrationProject/wiki/__Interim-Verification-Database-Meeting-Log)
 >>
->[Home](https://github.com/CIMDBORG/CIMMigrationProject/wiki/Home)
+>[Back to Projects](https://github.com/CIMDBORG/CIMMigrationProject/wiki/__Interim-Verification-Database)
 
-# PROGRESS LOG
-|Date|Progress Detail|
-|------|-------------------------------------------------------------------------------------------------------------| 
-|13-Dec|	Daily Verification and Weekly Verification screen designs done|
-|16-Dec|	Daily Verification screen fully functional|
-|17-Dec|	Saturday Verification screen fully functional; source detail, assignments design finished|
-|23-Dec|	Help needed screen done; source detail screen fully functional|
-|26-Dec|	Assignments screen is now fully functional. The entire backend is functional and ready for testing|
-
+[Home](https://github.com/CIMDBORG/CIMMigrationProject/wiki/Home)
 ***
 # MEETING / DISCUSSION / COLLABORATION LOG
 |Date|Time Spent|Contributors|Details|
