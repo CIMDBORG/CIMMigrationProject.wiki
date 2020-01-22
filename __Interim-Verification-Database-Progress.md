@@ -1,3 +1,8 @@
+>>[Back to Projects](https://github.com/CIMDBORG/CIMMigrationProject/wiki/Projects)
+>
+>[Home](https://github.com/CIMDBORG/CIMMigrationProject/wiki/Home)
+
+***
 # PROGRESS LOG
 |Date|Progress Detail|
 |------|-------------------------------------------------------------------------------------------------------------| 
@@ -7,8 +12,4 @@
 |23-Dec|	Help needed screen done; source detail screen fully functional|
 |26-Dec|	Assignments screen is now fully functional. The entire backend is functional and ready for testing|
 
-***
->[Back to Projects](https://github.com/CIMDBORG/CIMMigrationProject/wiki/Projects)
-
-[Home](https://github.com/CIMDBORG/CIMMigrationProject/wiki/Home)
 ***
