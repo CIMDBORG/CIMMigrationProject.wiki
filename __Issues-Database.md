@@ -3,7 +3,7 @@
 >>
 >>[Change History](https://github.com/CIMDBORG/CIMMigrationProject/wiki/__Issues-Database-Change-History)
 >>
->>[SQL Tables](https://github.com/CIMDBORG/CIMMigrationProject/wiki/__Issues-Database-SQL-Database)
+>>[SQL Tables](https://github.com/CIMDBORG/CIMMigrationProject/wiki/__Issues-Database-SQL-Tables)
 >>
 >>[Development Timeline](https://github.com/CIMDBORG/CIMMigrationProject/wiki/__Issues-Database-Development-Timeline)
 >
