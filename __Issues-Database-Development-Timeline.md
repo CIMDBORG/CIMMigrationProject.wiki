@@ -2,3 +2,103 @@
 >
 [Home](https://github.com/CIMDBORG/CIMMigrationProject/wiki/Home)
 ***
+**Timeline of Development**
+
+| Task Name                                                                                                                       | Duration | Start        | Finish       |
+|---------------------------------------------------------------------------------------------------------------------------------|----------|--------------|--------------|
+| New Production Support Database                                                                                                 | 479 days | Thu 3/1/18   | Tue 12/31/19 |
+|    Planning Phase                                                                                                               | 479 days | Thu 3/1/18   | Tue 12/31/19 |
+|        Software Evaluation & Database Study                                                                                     | 22 days  | Thu 3/1/18   | Fri 3/30/18  |
+|        Review Results                                                                                                           | 2 days   | Fri 4/27/18  | Mon 4/30/18  |
+|        Define Roles and Responsibilities                                                                                        | 22 days  | Wed 5/2/18   | Thu 5/31/18  |
+|        Develop Design Deliverable Status Templates                                                                              | 12 days  | Fri 6/1/18   | Mon 6/18/18  |
+|    Requirement Definition & Design                                                                                              | 436 days | Tue 5/1/18   | Tue 12/31/19 |
+|        Function Design                                                                                                          | 99 days? | Tue 4/3/18   | Fri 8/17/18  |
+|          Define Feature List of Design Components                                                                               | 3 days   | Mon 6/11/18  | Wed 6/13/18  |
+|          Detailed Function Design - Tables - OneNote                                                                            |          |              |              |
+|          Detailed Function Design - Queries - OneNote                                                                           | 20 days  | Tue 4/3/18   | Mon 4/30/18  |
+|          Detailed Function Design - Screens - OneNote                                                                           | 10 days  | Mon 6/18/18  | Fri 6/29/18  |
+|          Detailed Function Design - Reporting - OneNote                                                                         | 10 days  | Mon 6/25/18  | Fri 7/6/18   |
+|          Detailed Function Design - Validation - OneNote                                                                        | 13 days  | Wed 8/1/18   | Fri 8/17/18  |
+|          Finalize FD Doc & Development Project Plan - Production Support SQL Migration Project Plan                             |          |              |              |
+|           FD Review & Sign-off                                                                                                  |          |              |              |
+|        Table Definition                                                                                                         | 28 days  | Mon 6/24/19  | Wed 7/31/19  |
+|           Database Design on SQL Server                                                                                         | 28 days  | Mon 6/24/19  | Wed 7/31/19  |
+|           Convert Access Queries to SQL Stored Procedures                                                                       | 28 days  | Mon 6/24/19  | Wed 7/31/19  |
+|        Screen Architecture                                                                                                      | 315 days | Mon 6/19/17  | Fri 8/31/18  |
+|           Login Mock-ups                                                                                                        | 5 days   | Mon 6/19/17  | Fri 6/23/17  |
+|           Issues Mock-ups                                                                                                       | 5 days   | Mon 6/19/17  | Fri 6/23/17  |
+|           Manager Mock-ups                                                                                                      | 29 days  | Mon 7/24/17  | Thu 8/31/17  |
+|           Report Mock-Ups                                                                                                       | 10 days  | Mon 6/12/17  | Fri 6/23/17  |
+|       Screen Validation                                                                                                         | 1 day?   | Tue 12/31/19 | Tue 12/31/19 |
+|          Login Menu - ID based                                                                                                  | 1 day?   | Tue 12/31/19 | Tue 12/31/19 |
+|             Main Menu display driven by role                                                                                    |          |              |              |
+|          New Issues, BC, Defect, Inquiries, Key Entry Form - New Entries                                                        | 1 day?   | Tue 12/31/19 | Tue 12/31/19 |
+|             Pre-populated Static Data                                                                                           | 1 day?   | Tue 12/31/19 | Tue 12/31/19 |
+|                System - pre-populated based on User login                                                                       | 1 day?   | Tue 12/31/19 | Tue 12/31/19 |
+|                   Selection for users with more than System                                                                     |          |              |              |
+|                Number of Days - # days an item has been opened to date                                                          |          |              |              |
+|                Owner - pre-populated based on User login                                                                        |          |              |              |
+|                Manager - pre-populated based on User login                                                                      | 1 day?   | Tue 12/31/19 | Tue 12/31/19 |
+|                   Need to account for Supes with Systems that fall under more than one manager                                  |          |              |              |
+|             Pre-populated Data - Editable                                                                                       | 1 day?   | Tue 12/31/19 | Tue 12/31/19 |
+|                Status drop-down menu - default to Pending for new items                                                         | 1 day    | Tue 12/31/19 | Tue 12/31/19 |
+|                Opened Date - Defaults to current date - Editable                                                                |          |              |              |
+|             Title, Supporting Details, Business Impacts - 255 Characters                                                        |          |              |              |
+|             Manager Only                                                                                                        | 1 day?   | Tue 12/31/19 | Tue 12/31/19 |
+|                Hot Topic checkbox - enabled for Manager only                                                                    |          |              |              |
+|                Manager Update Notes - enabled for Manager only                                                                  |          |              |              |
+|                Manager Review checkbox - enabled for Manager only                                                               |          |              |              |
+|                Updates Required checkbox - enabled for Manager only                                                             | 1 day?   | Tue 12/31/19 | Tue 12/31/19 |
+|                   Enable only when comments are entered in Manager Update Notes                                                 |          |              |              |
+|             User Only                                                                                                           | 1 day?   | Tue 12/31/19 | Tue 12/31/19 |
+|                Updates Completed checkbox - enabled for User only                                                               | 1 day?   | Tue 12/31/19 | Tue 12/31/19 |
+|                   Enable only when User updates the item (Title, Supporting Details, Business Impacts)                          |          |              |              |
+|    Build                                                                                                                        | 637 days | Mon 7/24/17  | Tue 12/31/19 |
+|        Screens                                                                                                                  | 402 days | Mon 6/18/18  | Tue 12/31/19 |
+|          New Login Screen                                                                                                       | 1 day?   | Tue 12/31/19 | Tue 12/31/19 |
+|             Based on ADID - flagged as either Manager or User                                                                   |          |              |              |
+|           New Main Menu                                                                                                         | 5 days   | Mon 6/18/18  | Fri 6/22/18  |
+|              New Issues, BC, Defect, Inquiries Key Entry Form                                                                   | 5 days   | Mon 6/18/18  | Fri 6/22/18  |
+|              New Prioritization by System Grid View                                                                             | 29 days  | Mon 7/24/17  | Thu 8/31/17  |
+|              Search                                                                                                             | 6 days   | Mon 8/27/18  | Mon 9/3/18   |
+|              Managers                                                                                                           |          |              |              |
+|                                                                                                                                 | 6 days   | Mon 8/27/18  | Mon 9/3/18   |
+|           New Weekly Tasks Menu                                                                                                 | 1 day?   | Tue 12/31/19 | Tue 12/31/19 |
+|              Weekly System Priority Review                                                                                      | 1 day?   | Tue 12/31/19 | Tue 12/31/19 |
+|                New Issues, BC, Defect, Inquiries, Key Entry Form - display all items for User's system                          |          |              |              |
+|                Selection for users with more than System                                                                        |          |              |              |
+|                ** Select system to review?                                                                                      |          |              |              |
+|              Weekly Priority Supervisor Review                                                                                  | 1 day?   | Tue 12/31/19 | Tue 12/31/19 |
+|                New items entered in that have not been reviewed                                                                 |          |              |              |
+|              Weekly Review of Closed Items                                                                                      | 1 day?   | Tue 12/31/19 | Tue 12/31/19 |
+|                Items that have been closed which have not been reviewed                                                         |          |              |              |
+|          New Managers Menu                                                                                                      | 1 day?   | Tue 12/31/19 | Tue 12/31/19 |
+|             Manager Review of New Items                                                                                         | 1 day    | Tue 12/31/19 | Tue 12/31/19 |
+|             Manager - Hot Topic Review                                                                                          | 1 day?   | Tue 12/31/19 | Tue 12/31/19 |
+|                New Issues, BC, Defect, Inquiries, Key Entry Form display all items for each System - Hot Topic checkbox enabled |          |              |              |
+|             Manager - Director's Review                                                                                         | 1 day?   | Tue 12/31/19 | Tue 12/31/19 |
+|                New Issues, BC, Defect, Inquiries, Key Entry Form display all items for selected Director                        |          |              |              |
+|             Business Cases                                                                                                      | 1 day?   | Tue 12/31/19 | Tue 12/31/19 |
+|                BC - Submitted Review                                                                                            |          |              |              |
+|                BC - Pending Review                                                                                              |          |              |              |
+|             Execute Weekly Aging Report                                                                                         |          |              |              |
+|             Execute My Talent End of Year Results                                                                               |          |              |              |
+|          New Reports Menu                                                                                                       | 1 day    | Tue 12/31/19 | Tue 12/31/19 |
+|              Aging Items                                                                                                        |          |              |              |
+|              Application Priority Report - PDF                                                                                  |          |              |              |
+|              Region Priority Reports                                                                                            | 1 day    | Tue 12/31/19 | Tue 12/31/19 |
+|                 Region Priority Report of Open Items PDF                                                                        |          |              |              |
+|                 Region Priority Report of Open Items Excel                                                                      |          |              |              |
+|                 Region Priority Report of Closed Items Excel                                                                    |          |              |              |
+|             * Not Needed *  Director's Reports                                                                                  | 1 day    | Tue 12/31/19 | Tue 12/31/19 |
+|                 Director's Report - All Items PDF                                                                               |          |              |              |
+|                 Director's Report - Closed Items PDF                                                                            |          |              |              |
+|               Hot Topic Report                                                                                                  | 1 day    | Tue 12/31/19 | Tue 12/31/19 |
+|                 Manager Hot Topic Report PDF                                                                                    |          |              |              |
+|               Business Cases Reports                                                                                            | 1 day    | Tue 12/31/19 | Tue 12/31/19 |
+|                 Business Cases - Submitted for Approvals PDF                                                                    |          |              |              |
+|                 Business Cases - Pending Final Approval PDF                                                                     |          |              |              |
+|              Process Improvement/Value Added                                                                                    | 1 day    | Tue 12/31/19 | Tue 12/31/19 |
+|          New Search Screen                                                                                                      | 1 day?   | Tue 12/31/19 | Tue 12/31/19 |
+|             Search by User, System, BC/Issue/Defect/HDFS #                                                                      |          |              |              |
