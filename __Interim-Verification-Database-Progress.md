@@ -8,7 +8,7 @@
 |26-Dec|	Assignments screen is now fully functional. The entire backend is functional and ready for testing|
 
 ***
->[Back to Projects](https://github.com/CIMDBORG/CIMMigrationProject/wiki/__Interim-Verification-Database)
+>[Back to Projects](https://github.com/CIMDBORG/CIMMigrationProject/wiki/Projects)
 
 [Home](https://github.com/CIMDBORG/CIMMigrationProject/wiki/Home)
 ***
