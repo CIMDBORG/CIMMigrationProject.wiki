@@ -26,7 +26,7 @@
 |Sophia|Interim Form Mockup|1 hour|100%|11/20|11/20|
 |Sophia|SQL Training|1 hour|100%|11/13|11/13|
 |Brandon/Tau/Morty/Jeff|UAD Audit Database - Flow Chart Analysis|1 hour|100%|11/26|  |
-|Nick|Create C# program to automate loading of Print Vendor data to SQL S|2 hours|33%|11/15|  |
+|Nick|Create C# program to automate loading of Print Vendor data to SQL S|6 hours|100%|11/15| 12/2 |
 |Mike Fig-Pawel-Dom|Interim Database - Back End|10 hours|80%|12/4|
 |Mike Fig-Pawel-Dom|Interim Database - Front End|4 hours|75%|11/21|
 |Mike|Add Purge Flag Query| | | |
