@@ -1,3 +1,9 @@
+>>
+>[Back to Projects](https://github.com/CIMDBORG/CIMMigrationProject/wiki/Projects)
+
+[Home](https://github.com/CIMDBORG/CIMMigrationProject/wiki/Home)
+
+
 # Current Process
 1. The first step includes running a query in DWH to secure the raw data that will be used to derive the CAW. 
 2. Update the DWH query in the 'year' and 'month' section of the where clause. Also include the ASD data by bringing in the following columns from the 'VnR Table'  -> VnR billing - Information source code, and information source description
