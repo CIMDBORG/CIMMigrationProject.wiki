@@ -11,4 +11,6 @@ Welcome to the Projects Page. Select a Project Below..
 >>
 >>[EDI DB](https://github.com/CIMDBORG/CIMMigrationProject/wiki/__EDI)
 >
+>[Coding Standards](https://github.com/CIMDBORG/CIMMigrationProject/wiki/__Coding-Standards)
+>
 > [Home](https://github.com/CIMDBORG/CIMMigrationProject/wiki)
