@@ -1,4 +1,4 @@
-#### To facilitate collaboration, maximize accountability and to ensure recognition - this format for referential comments is a necessary item for any coding pages.
+### To facilitate collaboration, maximize accountability and to ensure recognition - this format for referential comments is a necessary item for any coding pages.
 ***
 Name:<br/>
 Function Name:<br/>
@@ -12,8 +12,8 @@ Date modified: <br/>
 Assistance Received: <br/>
 
 In the actual function code portion to only comment where it is required for easy integration of assistance from outside.
-
-Fields explained:
+***
+### Fields explained:
 
 **Name:**<br/><br/>
 **Function Name:**<br/><br/>
