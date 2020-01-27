@@ -43,4 +43,5 @@
 |Dom|Learn Markdown Formatting Language for Github Wiki|30 mins|100%|12/27|12/27|
 |Dom|Transfer Interim Database Info From OneNote to Github (formatting & organizing)|2 Hours|70%|12/27|12/27|
 |Dom|Transfer Billing Additional Tasks Table to GitHub Wiki|2 Hours|99%|12/27| |
+|Dom|Organize Github Wiki Site Map|5 hours|99%|1/27|Ongoing|
 |||||||
