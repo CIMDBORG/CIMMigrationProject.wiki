@@ -2,12 +2,11 @@
 
 Please select a page below:
 
-> [Home](https://github.com/CIMDBORG/CIMMigrationProject/wiki)
+
+>[Projects](https://github.com/CIMDBORG/CIMMigrationProject/wiki/Projects)
 >
->>[Projects](https://github.com/CIMDBORG/CIMMigrationProject/wiki/Projects)
->>
->>[Tasks](https://github.com/CIMDBORG/CIMMigrationProject/wiki/Tasks)
->>
+>[Tasks](https://github.com/CIMDBORG/CIMMigrationProject/wiki/Tasks)
+>
 >>[Git Flow Explained](https://github.com/CIMDBORG/CIMMigrationProject/wiki/__Git_Flow_Chart)
 
 
