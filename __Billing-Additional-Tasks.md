@@ -44,4 +44,10 @@
 |Dom|Transfer Interim Database Info From OneNote to Github (formatting & organizing)|2 Hours|70%|12/27|12/27|
 |Dom|Transfer Billing Additional Tasks Table to GitHub Wiki|2 Hours|99%|12/27| |
 |Dom|Organize Github Wiki Site Map|5 hours|99%|1/27|Ongoing|
+|Morty & Mike|Create test environment for both the EDI and billing DBs|1:45|100%|02/13/20|02/13/20|
+|Morty|Demonstrate proper code commenting standards|1:00|100%|02/06/20|02/06/20|
+|Morty|Comment the code put in already|3:00|Ongoing|02/06/20|--|
+|Dom|Comment Existing C# Code|1:30|Ongoing|2/6/20|--|
+|Morty|Demonstrate how to import file securely via c#|:45|100%|02/10/20|02/10/20|
 |||||||
+|Morty|Review Comments of code submitted by users|:30|Ongoing|02/13/20||
