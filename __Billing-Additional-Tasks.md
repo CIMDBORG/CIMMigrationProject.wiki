@@ -47,10 +47,12 @@
 |Morty & Mike|Create test environment for both the EDI and billing DBs|1:45|100%|02/13/20|02/13/20|
 |Morty|Demonstrate proper code commenting standards|1:00|100%|02/06/20|02/06/20|
 |Morty|Comment the code put in already|3:00|Ongoing|02/06/20|--|
-|Dom|Comment Existing C# Code|1:30|Ongoing|2/6/20|--|
+|Dom|Comment Existing C# Code|2:00|Ongoing|2/6/20|--|
 |Morty|Demonstrate how to import file securely via c#|:45|100%|02/10/20|02/10/20|
 |Morty|Review Comments of code submitted by users|:30|Ongoing|02/13/20||
 |Brandon|Model and Code new Database menu screens|6hrs|100%|01/27/2020|02/03/2020|
 |Brandon|Code small format and function fixes within Issues DB|2hrs|100%|02/05/2020|02/05/2020|
 |Brandon|Test new button functionality to enhance user experience|4hrs|100%|02/06/2020|Ongoing|
+|Paul|Comment existing code|2:00|Ongoing|2/12/20|--|
+|Mike Fig|Code comments|8:00|Ongoing|2/12/20|--|
 |||||||
