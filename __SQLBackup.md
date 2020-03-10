@@ -28,3 +28,6 @@ c.	Restore To… Default is most recent Backup. If another backup is needed<br/>
 4.	The Red Line indicates the backup selected to restore
 5.	Click ‘ OK ‘ after selecting correct backup<br/>
 a.	Return to Backup Wizard and click ‘ OK ‘ to finalize the restore.
+
+***
+>[Home](https://github.com/CIMDBORG/CIMMigrationProject/wiki)
